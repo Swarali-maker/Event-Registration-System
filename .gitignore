@@ -1,0 +1,27 @@
+# Compiled Java files
+*.class
+
+# Logs
+*.log
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+bin/
+out/
+
+# Secrets
+*.env
+
+# Database config
+config/db.properties
